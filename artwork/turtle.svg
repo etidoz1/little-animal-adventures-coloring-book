@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Toby the Turtle coloring illustration">
+<rect width="800" height="1000" fill="white"/>
+<g fill="none" stroke="#171717" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+
+<ellipse cx="390" cy="570" rx="230" ry="155"/><path d="M200 570 Q230 340 390 350 Q560 340 590 570 Q560 740 390 735 Q230 740 200 570Z"/>
+<path d="M300 690 L270 815 L340 815 L370 715 M455 715 L485 815 L555 815 L520 680"/>
+<path d="M570 510 Q650 450 680 510 Q700 565 650 600 L590 590"/>
+<path d="M290 500 L390 410 L490 500 L450 620 L330 620Z M390 410 L390 570 M290 500 L450 620 M490 500 L330 620"
+<circle cx="650" cy="520" r="12" fill="#171717"/><path d="M650 560 Q670 575 685 555"/>
+<path d="M85 850 Q400 830 715 850" stroke-width="8"/>
+<path d="M140 850 l-22 -38 m22 38 l22 -38 M650 850 l-22 -38 m22 38 l22 -38" stroke-width="7"/>
+<path d="M120 140 Q155 95 205 130 Q245 80 295 125 M530 125 Q575 80 615 130 Q660 90 690 145" stroke-width="7"/>
+</g></svg>

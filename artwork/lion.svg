@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Leo the Lion coloring illustration">
+<rect width="800" height="1000" fill="white"/>
+<g fill="none" stroke="#171717" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M400 245 C520 190 625 280 615 390 C700 480 640 610 580 645 C560 760 470 795 400 745 C320 800 225 745 220 645 C145 600 115 485 185 400 C160 290 285 205 400 245Z"/>
+<ellipse cx="400" cy="520" rx="150" ry="165"/><path d="M300 660 Q275 735 295 825 L365 825 L380 720 M420 720 Q440 770 435 825 L505 825 L500 660"/>
+<path d="M325 485 Q350 455 375 485 M425 485 Q450 455 475 485 M365 570 Q400 600 435 570"
+<circle cx="350" cy="525" r="13" fill="#171717"/><circle cx="450" cy="525" r="13" fill="#171717"/><path d="M385 545 Q400 530 415 545 Q410 570 400 570Z" fill="#171717"/><path d="M400 570 Q370 610 345 580 M400 570 Q430 610 455 580"/><path d="M280 350 Q320 320 340 355 M460 355 Q490 320 520 350"/>
+<path d="M85 850 Q400 830 715 850" stroke-width="8"/>
+<path d="M140 850 l-22 -38 m22 38 l22 -38 M650 850 l-22 -38 m22 38 l22 -38" stroke-width="7"/>
+<path d="M120 140 Q155 95 205 130 Q245 80 295 125 M530 125 Q575 80 615 130 Q660 90 690 145" stroke-width="7"/>
+</g></svg>

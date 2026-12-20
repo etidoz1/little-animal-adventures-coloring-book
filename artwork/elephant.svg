@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Ellie the Elephant coloring illustration">
+<rect width="800" height="1000" fill="white"/>
+<g fill="none" stroke="#171717" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+
+<ellipse cx="400" cy="560" rx="205" ry="205"/><ellipse cx="245" cy="525" rx="105" ry="145"/><ellipse cx="555" cy="525" rx="105" ry="145"/>
+<path d="M315 680 Q290 770 305 825 L365 825 L385 730 M435 730 Q455 770 445 825 L505 825 L510 680"/>
+<path d="M490 535 Q610 535 600 650 Q590 745 520 725 Q485 715 510 675 Q545 640 520 610"/>
+<path d="M345 510 Q365 475 390 510 M445 510 Q465 475 490 510"/>
+<path d="M375 590 Q410 625 445 590"
+<circle cx="365" cy="545" r="13" fill="#171717"/><circle cx="465" cy="545" r="13" fill="#171717"/><path d="M390 565 Q415 580 440 565 M400 600 Q415 615 430 600"/><path d="M250 430 Q225 385 265 370 M550 430 Q575 385 535 370"/>
+<path d="M85 850 Q400 830 715 850" stroke-width="8"/>
+<path d="M140 850 l-22 -38 m22 38 l22 -38 M650 850 l-22 -38 m22 38 l22 -38" stroke-width="7"/>
+<path d="M120 140 Q155 95 205 130 Q245 80 295 125 M530 125 Q575 80 615 130 Q660 90 690 145" stroke-width="7"/>
+</g></svg>
